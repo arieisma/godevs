@@ -74,6 +74,7 @@ func greet(w http.ResponseWriter, r *http.Request) {
 	fmt.Fprintf(w, "<html><body>\n")
 	fmt.Fprintf(w, "<h1>%s, %s!</h1>\n", *greeting, html.EscapeString(name))
 	fmt.Fprintf(w, "<h2>Selamat Datang Gooper!</h2>\n")
+	fmt.Fprintf(w, "<h2>Berdoa Jangan Lupa 🙏</h2>\n")
 	fmt.Fprintf(w, "</body></html>\n")
 	fmt.Fprintf(w, "%s, %s!\n", *greeting, html.EscapeString(name))
 }
